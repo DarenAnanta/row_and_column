@@ -1,16 +1,18 @@
-# row_and_column
+# Flutter Row & Column Practice
 
-A new Flutter project.
+Basic layout exercise combining `Row` and `Column` widgets.
 
-## Getting Started
+Part of my Mobile Programming practicum exercises.
 
-This project is a starting point for a Flutter application.
+## What it covers
 
-A few resources to get you started if this is your first Flutter project:
+- Nesting `Row` inside `Column`
+- Centering content with `MainAxisAlignment`
+- Spacing with `SizedBox`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
